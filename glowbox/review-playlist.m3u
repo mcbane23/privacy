@@ -1,0 +1,17 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="test1" group-title="Test streams",Apple Bip-Bop (HLS)
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="test2" group-title="Test streams",Apple Bip-Bop 16x9 (HLS)
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-id="test3" group-title="Test streams",Akamai live test (HLS)
+https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/master.m3u8
+#EXTINF:-1 tvg-id="test4" group-title="Test streams",Mux test stream (HLS)
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="test5" group-title="Test streams",Unified Streaming demo (HLS)
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="movie1" group-title="Open movies",Big Buck Bunny (Blender, CC BY)
+https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
+#EXTINF:-1 tvg-id="movie2" group-title="Open movies",Sintel (Blender, CC BY)
+https://storage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4
+#EXTINF:-1 tvg-id="movie3" group-title="Open movies",Elephants Dream (Blender, CC BY)
+https://storage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4
